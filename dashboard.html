@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Comics - Fisika Komputasi</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+        
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        
+        .journal-card {
+            transition: all 0.3s ease;
+            border-radius: 12px;
+        }
+        
+        .journal-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+        }
+        
+        .status-badge {
+            font-size: 0.75rem;
+            padding: 0.25rem 0.75rem;
+            border-radius: 20px;
+            font-weight: 500;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 min-h-screen flex flex-col">
+    <!-- Header -->
+    <header class="bg-white shadow-sm">
+        <div class="container mx-auto px-4 py-4">
+            <div class="flex items-center justify-between">
+                <div class="flex items-center space-x-3">
+                    <div class="w-12 h-12 bg-gradient-to-r from-blue-600 to-purple-600 rounded-lg flex items-center justify-center">
+                        <i class="fas fa-atom text-white text-xl"></i>
+                    </div>
+                    <div>
+                        <h1 class="text-xl font-bold text-gray-800">COMICS LABORATORY</h1>
+                        <p class="text-sm text-gray-600">Fisika Komputasi</p>
+                    </div>
+                </div>
+                
+                <nav class="hidden md:flex items-center space-x-6">
+                    <a href="#" class="text-blue-600 font-medium">Jurnal</a>
+                </nav>
+                
+                <button class="md:hidden text-gray-600">
+                    <i class="fas fa-bars text-xl"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-grow container mx-auto px-4 py-8">
+        <!-- Page Header -->
+        <div class="text-center mb-8">
+            <h2 class="text-2xl md:text-3xl font-bold text-gray-800 mb-2">Jurnal Praktikum Fisika Komputasi</h2>
+            <p class="text-gray-600">This journal contains practicum questions that must be completed as part of the learning activities</p>
+        </div>
+
+        <!-- Journals Grid -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mb-12">
+            <!-- Jurnal 1 -->
+            <div class="journal-card bg-white p-6 border border-gray-200">
+                <div class="flex items-start justify-between mb-4">
+                    <div class="w-10 h-10 bg-blue-100 rounded-lg flex items-center justify-center">
+                        <i class="fas fa-calculator text-blue-600"></i>
+                    </div>
+                    <span class="status-badge bg-green-100 text-green-800">Active</span>
+                </div>
+                
+                <h3 class="text-lg font-semibold text-gray-800 mb-2">Jurnal 1</h3>
+                <p class="text-gray-600 mb-4">Operasi Dasar Pada Sinyal</p>
+                
+                <div class="space-y-2 text-sm text-gray-600 mb-4">
+                    <div class="flex items-center">
+                        <i class="fas fa-calendar-alt mr-2 w-4"></i>
+                        <span>Dibuka: 15 Jan 2024</span>
+                    </div>
+                    <div class="flex items-center">
+                        <i class="fas fa-calendar-times mr-2 w-4"></i>
+                        <span>Ditutup: 30 Jan 2024</span>
+                    </div>
+                </div>
+                
+                    <!-- Tombol akses langsung ke PDF -->
+                    <a href="https://telkomuniversityofficial-my.sharepoint.com/:b:/r/personal/comicslaboratory_365_telkomuniversity_ac_id/Documents/Lab%20Fisika%20Komputasi/Praktikum%20Fisika%20Komputasi%202025-2026/Divisi%20Praktikum/JURNAL/JURNAL%20SOAL/JURNAL%20MODUL%201.pdf?csf=1&web=1&e=ax3Zst" 
+                    target="_blank" 
+                    class="block w-full bg-blue-600 text-center text-white py-2 px-4 rounded-lg hover:bg-blue-700 transition-colors">
+                        Akses Jurnal
+                    </a>
+                </button>
+            </div>
+
+            <!-- Jurnal 2 -->
+            <div class="journal-card bg-white p-6 border border-gray-200">
+                <div class="flex items-start justify-between mb-4">
+                    <div class="w-10 h-10 bg-purple-100 rounded-lg flex items-center justify-center">
+                        <i class="fas fa-chart-line text-purple-600"></i>
+                    </div>
+                    <span class="status-badge bg-yellow-100 text-yellow-800">Upcoming</span>
+                </div>
+                
+                <h3 class="text-lg font-semibold text-gray-800 mb-2">Jurnal 2</h3>
+                <p class="text-gray-600 mb-4">Operasi Konvolusi Dua Sinyal</p>
+                
+                <div class="space-y-2 text-sm text-gray-600 mb-4">
+                    <div class="flex items-center">
+                        <i class="fas fa-calendar-alt mr-2 w-4"></i>
+                        <span>Dibuka: 1 Feb 2024</span>
+                    </div>
+                    <div class="flex items-center">
+                        <i class="fas fa-calendar-times mr-2 w-4"></i>
+                        <span>Ditutup: 15 Feb 2024</span>
+                    </div>
+                </div>
+                
+                <button class="w-full bg-gray-400 text-white py-2 px-4 rounded-lg cursor-not-allowed" disabled>
+                    Belum Tersedia
+                </button>
+            </div>
+
+            <!-- Jurnal 3 -->
+            <div class="journal-card bg-white p-6 border border-gray-200">
+                <div class="flex items-start justify-between mb-4">
+                    <div class="w-10 h-10 bg-green-100 rounded-lg flex items-center justify-center">
+                        <i class="fas fa-wave-square text-green-600"></i>
+                    </div>
+                    <span class="status-badge bg-yellow-100 text-yellow-800">Upcoming</span>
+                </div>
+                
+                <h3 class="text-lg font-semibold text-gray-800 mb-2">Jurnal 3</h3>
+                <p class="text-gray-600 mb-4">Representasi Sinyal dalam Domain Waktu dan Domain Frekuensi</p>
+                
+                <div class="space-y-2 text-sm text-gray-600 mb-4">
+                    <div class="flex items-center">
+                        <i class="fas fa-calendar-alt mr-2 w-4"></i>
+                        <span>Dibuka: 20 Feb 2024</span>
+                    </div>
+                    <div class="flex items-center">
+                        <i class="fas fa-calendar-times mr-2 w-4"></i>
+                        <span>Ditutup: 5 Mar 2024</span>
+                    </div>
+                </div>
+                
+                <button class="w-full bg-gray-400 text-white py-2 px-4 rounded-lg cursor-not-allowed" disabled>
+                    Belum Tersedia
+                </button>
+            </div>
+
+            <!-- Jurnal 4 -->
+            <div class="journal-card bg-white p-6 border border-gray-200">
+                <div class="flex items-start justify-between mb-4">
+                    <div class="w-10 h-10 bg-red-100 rounded-lg flex items-center justify-center">
+                        <i class="fas fa-fire text-red-600"></i>
+                    </div>
+                    <span class="status-badge bg-yellow-100 text-yellow-800">Upcoming</span>
+                </div>
+                
+                <h3 class="text-lg font-semibold text-gray-800 mb-2">Jurnal 4</h3>
+                <p class="text-gray-600 mb-4">Pemfilteran Pada Sinyal Wicara</p>
+                
+                <div class="space-y-2 text-sm text-gray-600 mb-4">
+                    <div class="flex items-center">
+                        <i class="fas fa-calendar-alt mr-2 w-4"></i>
+                        <span>Dibuka: 10 Mar 2024</span>
+                    </div>
+                    <div class="flex items-center">
+                        <i class="fas fa-calendar-times mr-2 w-4"></i>
+                        <span>Ditutup: 25 Mar 2024</span>
+                    </div>
+                </div>
+                
+                <button class="w-full bg-gray-400 text-white py-2 px-4 rounded-lg cursor-not-allowed" disabled>
+                    Belum Tersedia
+                </button>
+            </div>
+
+            <!-- Jurnal 5 -->
+            <div class="journal-card bg-white p-6 border border-gray-200">
+                <div class="flex items-start justify-between mb-4">
+                    <div class="w-10 h-10 bg-indigo-100 rounded-lg flex items-center justify-center">
+                        <i class="fas fa-magnet text-indigo-600"></i>
+                    </div>
+                    <span class="status-badge bg-yellow-100 text-yellow-800">Upcoming</span>
+                </div>
+                
+                <h3 class="text-lg font-semibold text-gray-800 mb-2">Jurnal 5</h3>
+                <p class="text-gray-600 mb-4">Operasi Dasar Citra Digital</p>
+                
+                <div class="space-y-2 text-sm text-gray-600 mb-4">
+                    <div class="flex items-center">
+                        <i class="fas fa-calendar-alt mr-2 w-4"></i>
+                        <span>Dibuka: 1 Des 2023</span>
+                    </div>
+                    <div class="flex items-center">
+                        <i class="fas fa-calendar-times mr-2 w-4"></i>
+                        <span>Ditutup: 15 Des 2023</span>
+                    </div>
+                </div>
+                
+                <button class="w-full bg-gray-400 text-white py-2 px-4 rounded-lg cursor-not-allowed" disabled>
+                   Belum Tersedia
+                </button>
+            </div>
+
+            <!-- Jurnal 6 -->
+            <div class="journal-card bg-white p-6 border border-gray-200">
+                <div class="flex items-start justify-between mb-4">
+                    <div class="w-10 h-10 bg-orange-100 rounded-lg flex items-center justify-center">
+                        <i class="fas fa-microscope text-orange-600"></i>
+                    </div>
+                    <span class="status-badge bg-yellow-100 text-yellow-800">Upcoming</span>
+                </div>
+                
+                <h3 class="text-lg font-semibold text-gray-800 mb-2">Jurnal 6</h3>
+                <p class="text-gray-600 mb-4">Pengolahan Sinyal Image dengan Template Matching dan Normalized Cross Correlation</p>
+                
+                <div class="space-y-2 text-sm text-gray-600 mb-4">
+                    <div class="flex items-center">
+                        <i class="fas fa-calendar-alt mr-2 w-4"></i>
+                        <span>Dibuka: 20 Nov 2023</span>
+                    </div>
+                    <div class="flex items-center">
+                        <i class="fas fa-calendar-times mr-2 w-4"></i>
+                        <span>Ditutup: 5 Des 2023</span>
+                    </div>
+                </div>
+                
+                <button class="w-full bg-gray-400 text-white py-2 px-4 rounded-lg cursor-not-allowed" disabled>
+                   Belum Tersedia
+                </button>
+            </div>
+        </div>
+
+        <!-- Info Section -->
+        <div class="bg-blue-50 rounded-lg p-6 mb-8">
+            <div class="flex items-start">
+                <div class="w-8 h-8 bg-blue-600 rounded-full flex items-center justify-center mr-4 mt-1">
+                    <i class="fas fa-info-circle text-white"></i>
+                </div>
+                <div>
+                    <h3 class="text-lg font-semibold text-gray-800 mb-2">Informasi Penting</h3>
+                    <p class="text-gray-600 text-sm">
+                        Setiap jurnal praktikum akan dibuka sesuai jadwal yang telah ditentukan. Pastikan untuk mengumpulkan jawaban sebelum waktu penutupan jurnal. 
+                        Untuk pertanyaan teknis, hubungi asisten lab melalui menu kontak.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-8">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Kontak</h3>
+                    <div class="space-y-2 text-sm text-gray-300">
+                        <p><i class="fas fa-envelope mr-2"></i> labfiskom@universitas.ac.id</p>
+                        <p><i class="fas fa-brands fa-instagram mr-2"></i>@fiskomputasi</p>
+                        <p><i class="fas fa-map-marker-alt mr-2"></i> Gedung Deli, P222</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-700 mt-8 pt-6 text-center">
+                <p class="text-gray-300 text-sm">
+                    &copy; 2025 Laboratorium Fisika Komputasi. All rights reserved.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Simple functionality for journal buttons
+        document.querySelectorAll('.journal-card button:not([disabled])').forEach(button => {
+            button.addEventListener('click', function() {
+                const journalNumber = this.closest('.journal-card').querySelector('h3').textContent;
+                alert(`Mengakses ${journalNumber} - Fitur akan segera tersedia!`);
+            });
+        });
+
+        // Mobile menu toggle (simple implementation)
+        document.querySelector('button.md\\:hidden').addEventListener('click', function() {
+            alert('Menu mobile akan dikembangkan lebih lanjut');
+        });
+    </script>
+</body>
+</html>
